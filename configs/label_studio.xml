@@ -1,0 +1,9 @@
+<View>
+  <Text name="why" value="$why"/>
+  <Image name="img" value="$image" zoom="true" zoomControl="true"/>
+  <RectangleLabels name="box" toName="img">
+    <Label value="vehicle" background="green"/>
+    <Label value="ignore" background="gray"/>
+    <Label value="suspect" background="orange"/>
+  </RectangleLabels>
+</View>

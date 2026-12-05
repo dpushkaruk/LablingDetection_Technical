@@ -1,0 +1,9 @@
+# source videos and extracted frames (download from Pexels, then python scripts/extract.py)
+dataset/
+data/frames/
+# training / evaluation outputs
+runs/
+# environments
+.venv/
+__pycache__/
+*.zip

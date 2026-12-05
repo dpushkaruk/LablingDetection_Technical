@@ -1,0 +1,3 @@
+band,gt,tp,fn,fp,detection_rate,precision,fa_per_min,fa_per_min_pdf_formula,ap50,objects,ttfd_median_s,left_censored,never_detected
+0-200,1008,428,580,474,0.425,0.475,592.3,360.0,0.389,397,0.0,70,0.401
+200-400,974,421,553,90,0.432,0.824,112.5,68.4,0.516,447,0.0,80,0.441
